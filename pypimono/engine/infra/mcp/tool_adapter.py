@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import json
 from copy import deepcopy
-from typing import Any, override
+from typing import Any
+
+from typing_extensions import override
 
 from pypimono.engine.domain.ports.tool import OnToolUpdate, Tool, ToolResult
 from pypimono.engine.infra.mcp.remote_client import RemoteMcpClient

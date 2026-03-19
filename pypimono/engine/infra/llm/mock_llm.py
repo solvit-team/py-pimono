@@ -2,7 +2,8 @@ from __future__ import annotations
 
 import asyncio
 from collections.abc import Sequence
-from typing import override
+
+from typing_extensions import override
 
 from pypimono.engine.domain.messages import (
     AgentMessage,

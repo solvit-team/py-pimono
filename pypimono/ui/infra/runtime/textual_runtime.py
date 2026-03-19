@@ -1,7 +1,9 @@
 from __future__ import annotations
 
 from collections.abc import Callable
-from typing import Any, override
+from typing import Any
+
+from typing_extensions import override
 
 from pypimono.ui.application.ports.ui_port import UiPort
 from pypimono.ui.infra.runtime.base import UiRunner

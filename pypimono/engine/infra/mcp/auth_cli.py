@@ -7,8 +7,9 @@ import time
 import webbrowser
 from datetime import UTC, datetime
 from http.server import BaseHTTPRequestHandler, HTTPServer
-from typing import override
 from urllib import parse
+
+from typing_extensions import override
 
 from pypimono.engine.infra.mcp.manifest_store import (
     delete_remote_mcp_manifest,
@@ -149,7 +150,10 @@ def _cmd_status(settings: McpNotionSettings) -> int:
     print(f"manifest_tools: {len(manifest.tools) if manifest is not None else 0}")
     if not settings.pi_mcp_notion_enabled:
         print("warning: Notion MCP is configured locally but disabled in runtime settings.")
-        print("hint: set `PI_MCP_NOTION_ENABLED=true` (or `pi_mcp_notion_enabled=true`) and restart py-pimono.")
+        print(
+            "hint: set `PI_MCP_NOTION_ENABLED=true` "
+            "(or `pi_mcp_notion_enabled=true`) and restart py-pimono."
+        )
     return 0
 
 

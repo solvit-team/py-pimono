@@ -1,7 +1,9 @@
 from __future__ import annotations
 
 import asyncio
-from typing import Callable, override
+from typing import Callable
+
+from typing_extensions import override
 
 from pypimono.settings import OutputStyle
 from pypimono.ui.application.ports.ui_port import UiPort

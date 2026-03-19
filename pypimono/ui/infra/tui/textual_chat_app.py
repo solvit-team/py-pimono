@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 from collections.abc import Callable
-from typing import override
 
 from rich.markdown import Markdown as RichMarkdown
 from rich.style import Style
@@ -12,6 +11,7 @@ from textual.message import Message
 from textual.selection import Selection
 from textual.strip import Strip
 from textual.widgets import Header, RichLog, Static, TextArea
+from typing_extensions import override
 
 from pypimono.ui.application.ports.ui_port import UiPort
 from pypimono.ui.application.presentation.startup_formatter import format_ui_startup

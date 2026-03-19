@@ -1,7 +1,8 @@
 from __future__ import annotations
 
 from pathlib import Path
-from typing import override
+
+from typing_extensions import override
 
 from pypimono.engine.infra.workspace_fs.port import WorkspaceFsGateway
 

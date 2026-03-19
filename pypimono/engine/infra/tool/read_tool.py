@@ -1,8 +1,9 @@
 from __future__ import annotations
 
-from typing import Any, override
+from typing import Any
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError, field_validator
+from typing_extensions import override
 
 from pypimono.engine.domain.ports.tool import OnToolUpdate, Tool, ToolResult
 from pypimono.engine.infra.workspace_fs.port import WorkspaceFsGateway

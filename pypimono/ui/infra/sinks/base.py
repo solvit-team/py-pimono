@@ -1,7 +1,8 @@
 from __future__ import annotations
 
 from abc import ABC
-from typing import override
+
+from typing_extensions import override
 
 from pypimono.ui.application.ports.event_sinks import UiDisplaySink
 from pypimono.ui.application.presentation.view_models import (

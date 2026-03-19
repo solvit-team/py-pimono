@@ -1,7 +1,8 @@
 from __future__ import annotations
 
 from collections.abc import Callable
-from typing import override
+
+from typing_extensions import override
 
 from pypimono.integration.session_ui.event_mapper import to_ui_incoming_event
 from pypimono.integration.session_ui.startup_mapper import to_ui_startup_info

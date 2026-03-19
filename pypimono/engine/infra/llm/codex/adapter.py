@@ -1,7 +1,8 @@
 from __future__ import annotations
 
 from collections.abc import Callable, Sequence
-from typing import override
+
+from typing_extensions import override
 
 from pypimono.engine.domain.messages import AgentMessage, AssistantMessage
 from pypimono.engine.domain.ports.llm import LlmGateway

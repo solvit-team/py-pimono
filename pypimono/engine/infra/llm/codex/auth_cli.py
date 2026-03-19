@@ -7,8 +7,9 @@ import webbrowser
 from datetime import UTC, datetime
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
-from typing import override
 from urllib import parse
+
+from typing_extensions import override
 
 from pypimono.engine.infra.llm.codex.auth_models import CodexOAuthCredentials
 from pypimono.engine.infra.llm.codex.oauth_client import (

@@ -1,7 +1,8 @@
 from __future__ import annotations
 
 from collections.abc import Callable
-from typing import override
+
+from typing_extensions import override
 
 from pypimono.engine.application.agent import Agent
 from pypimono.engine.domain import agent_event as engine_events

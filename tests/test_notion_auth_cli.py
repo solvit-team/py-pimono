@@ -45,7 +45,10 @@ class NotionStatusCommandTests(unittest.TestCase):
         output = stdout.getvalue()
         self.assertEqual(result, 0)
         self.assertIn("enabled: True", output)
-        self.assertNotIn("warning: Notion MCP is configured locally but disabled in runtime settings.", output)
+        self.assertNotIn(
+            "warning: Notion MCP is configured locally but disabled in runtime settings.",
+            output,
+        )
 
 
 if __name__ == "__main__":

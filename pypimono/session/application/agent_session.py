@@ -1,7 +1,9 @@
 from __future__ import annotations
 
 from pathlib import Path
-from typing import Callable, override
+from typing import Callable
+
+from typing_extensions import override
 
 from pypimono.session.application.ports.agent_runtime_gateway import AgentRuntimeGateway
 from pypimono.session.application.ports.event_sinks import (

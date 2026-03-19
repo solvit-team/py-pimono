@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-from typing import Any, Callable, Generic, TypeVar, override
+from typing import Any, Callable, Generic, TypeVar
+
+from typing_extensions import override
 
 from pypimono.session.application.ports.session_store_gateway import SessionStoreGateway
 
