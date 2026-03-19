@@ -36,6 +36,14 @@ PI_LLM_PROVIDER=mockllm uv run pyai
 PI_OUTPUT_STYLE=plain uv run pyai
 ```
 
+환경에 따라 `pyai` 명령이 바로 잡히지 않으면, 다음처럼 모듈을 직접 실행하면 됩니다:
+
+```bash
+python3 -m pypimono
+```
+
+위의 다른 예시들도 같은 방식으로 `pyai` 대신 `python3 -m pypimono`로 바꿔서 실행하면 됩니다.
+
 ### 선택 사항: Notion MCP 로그인
 
 Notion hosted MCP 연동은 선택 사항입니다. 사용하려면 OAuth 로그인을 1회 완료하고 tool manifest를 동기화하면 됩니다.

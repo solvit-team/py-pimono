@@ -36,6 +36,14 @@ If you prefer plain terminal output instead of the default `textual` UI:
 PI_OUTPUT_STYLE=plain uv run pyai
 ```
 
+If `pyai` is unavailable in your environment, run the module directly instead:
+
+```bash
+python3 -m pypimono
+```
+
+The same idea applies to the other examples above: replace `pyai` with `python3 -m pypimono`.
+
 ### Optional Notion MCP login
 
 The Notion hosted MCP integration is optional. If you want to enable it, complete the OAuth login once and sync the tool manifest:
